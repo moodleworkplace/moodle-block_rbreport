@@ -59,7 +59,7 @@ class mobile {
             'templates' => [
                 [
                     'id' => 'main',
-                    'html' => $OUTPUT->render_from_template('block_rbreport/mobile_view_page', $data),
+                    'html' => $OUTPUT->render_from_template('block_rbreport/mobileapp/mobile_view_page', $data),
                 ],
             ],
             'javascript' => '',

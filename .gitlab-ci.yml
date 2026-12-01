@@ -16,7 +16,6 @@ variables:
   POSTGRES_PASSWORD: ""
   POSTGRES_HOST_AUTH_METHOD: "trust"
   DB: "pgsql"
-  MUSTACHE_IGNORE_NAMES: 'mobile*.mustache'
 
 .setupworkplace: &setupworkplace
   before_script:
